@@ -63,9 +63,7 @@ const MCP_TOOLS_SUMMARY = [
 export function ClaudeMcpSection({ onLoadScriptFromClaude }: ClaudeMcpSectionProps) {
   const [setupTab, setSetupTab] = useState<'claude-ai' | 'cli' | 'json'>('json');
   const [customBaseUrl, setCustomBaseUrl] = useState<string>('');
-  const [localAppDir, setLocalAppDir] = useState<string>(
-    'C:\\Users\\PC\\Documents\\Codex\\2026-12-20\\th\\work\\voiceover-app'
-  );
+  const [localAppDir, setLocalAppDir] = useState<string>('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isTesting, setIsTesting] = useState<boolean>(false);
   const [testStatus, setTestStatus] = useState<{

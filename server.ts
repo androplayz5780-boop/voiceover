@@ -1953,6 +1953,13 @@ async function transcribeMediaToSubtitles(params: {
 
 async function startServer() {
   const app = express();
+  app.disable('x-powered-by');
+  app.use((_req: Request, res: Response, next: NextFunction) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'no-referrer');
+    res.setHeader('Permissions-Policy', 'camera=(), geolocation=(), microphone=()');
+    next();
+  });
 
   app.post(
     '/api/subtitles/transcribe',
