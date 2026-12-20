@@ -1,0 +1,6 @@
+{
+  "name": "Zaid — Voiceover Artist & Studio",
+  "description": "Commercial, character, and documentary voiceover reels, acoustic booth signal chain, and direct session booking for 19-year-old vocal talent Zaid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
